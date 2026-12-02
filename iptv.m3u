@@ -1,213 +1,201 @@
 #EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://live.fanmingming.com/tv/CCTV1.png" group-title="央视",CCTV1综合(1080i)
-rtp://225.1.4.73:1102
+http://10.10.10.60:4022/udp/225.1.4.73:1102
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://live.fanmingming.com/tv/CCTV2.png" group-title="央视",CCTV2财经(1080i)
-rtp://225.1.4.74:1103
+http://10.10.10.60:4022/udp/225.1.4.74:1103
 #EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://live.fanmingming.com/tv/CCTV3.png" group-title="央视",CCTV3综艺(1080i)
-rtp://225.1.4.158:1194
+http://10.10.10.60:4022/udp/225.1.4.158:1194
 #EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://live.fanmingming.com/tv/CCTV4.png" group-title="央视",CCTV4中文国际(1080i)
-rtp://225.1.5.30:1333
+http://10.10.10.60:4022/udp/225.1.5.30:1333
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://live.fanmingming.com/tv/CCTV5.png" group-title="央视",CCTV5体育
-rtp://225.1.4.159:1195
+http://10.10.10.60:4022/udp/225.1.4.159:1195
 #EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://live.fanmingming.com/tv/CCTV6.png" group-title="央视",CCTV6电影(1080i)
-rtp://225.1.4.160:1196
+http://10.10.10.60:4022/udp/225.1.4.160:1196
 #EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://live.fanmingming.com/tv/CCTV7.png" group-title="央视",CCTV7国防军事(1080i)
-rtp://225.1.4.76:1105
+http://10.10.10.60:4022/udp/225.1.4.76:1105
 #EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://live.fanmingming.com/tv/CCTV8.png" group-title="央视",CCTV8电视剧(1080i)
-rtp://225.1.4.161:1197
+http://10.10.10.60:4022/udp/225.1.4.161:1197
 #EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://live.fanmingming.com/tv/CCTV9.png" group-title="央视",CCTV9记录(1080p)
-rtp://225.1.4.77:1106
+http://10.10.10.60:4022/udp/225.1.4.77:1106
 #EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://live.fanmingming.com/tv/CCTV10.png" group-title="央视",CCTV10科教(1080i)
-rtp://225.1.4.78:1107
+http://10.10.10.60:4022/udp/225.1.4.78:1107
 #EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="https://live.fanmingming.com/tv/CCTV11.png" group-title="央视",CCTV11戏曲(1080i)
-rtp://225.1.4.215:1268
+http://10.10.10.60:4022/udp/225.1.4.215:1268
 #EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="https://live.fanmingming.com/tv/CCTV12.png" group-title="央视",CCTV12社会与法(1080i)
-rtp://225.1.4.79:1108
+http://10.10.10.60:4022/udp/225.1.4.79:1108
 #EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="https://live.fanmingming.com/tv/CCTV13.png" group-title="央视",CCTV13新闻(1080i)
-rtp://225.1.4.113:1293
+http://10.10.10.60:4022/udp/225.1.4.113:1293
 #EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://live.fanmingming.com/tv/CCTV14.png" group-title="央视",CCTV14少儿(1080i)
-rtp://225.1.4.80:1109
+http://10.10.10.60:4022/udp/225.1.4.80:1109
 #EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://live.fanmingming.com/tv/CCTV15.png" group-title="央视",CCTV15音乐(1080i)
-rtp://225.1.4.216:1269
+http://10.10.10.60:4022/udp/225.1.4.216:1269
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://live.fanmingming.com/tv/CCTV17.png" group-title="央视",CCTV17农业农村(1080i)
-rtp://225.1.4.226:2506
+http://10.10.10.60:4022/udp/225.1.4.226:2506
 #EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://live.fanmingming.com/tv/CCTV5+.png" group-title="央视",CCTV5+体育赛事(1080i)
-rtp://225.1.4.75:1104
+http://10.10.10.60:4022/udp/225.1.4.75:1104
 #EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://live.fanmingming.com/tv/CCTV4K.png" group-title="央视",CCTV4K(2160p)
-rtp://225.1.5.65:1375
+http://10.10.10.60:4022/udp/225.1.5.65:1375
 #EXTINF:-1 tvg-id="CCTV4欧洲" tvg-name="CCTV4欧洲" tvg-logo="https://live.fanmingming.com/tv/CCTV4欧洲.png" group-title="央视",CCTV4中文国际欧洲(1080i)
-rtp://225.1.5.31:1342
+http://10.10.10.60:4022/udp/225.1.5.31:1342
 #EXTINF:-1 tvg-id="CCTV4美洲" tvg-name="CCTV4美洲" tvg-logo="https://live.fanmingming.com/tv/CCTV4美洲.png" group-title="央视",CCTV4中文国际美洲(1080i)
-rtp://225.1.5.32:1343
-
+http://10.10.10.60:4022/udp/225.1.5.32:1343
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://live.fanmingming.com/tv/河南卫视.png" group-title="本地",HNTV1河南卫视(1080i)
-rtp://225.1.4.98:1127
+http://10.10.10.60:4022/udp/225.1.4.98:1127
 #EXTINF:-1 tvg-id="河南都市" tvg-name="河南都市" tvg-logo="https://live.fanmingming.com/tv/河南都市.png" group-title="本地",HNTV2都市频道(1080i)
-rtp://225.1.4.52:1081
+http://10.10.10.60:4022/udp/225.1.4.52:1081
 #EXTINF:-1 tvg-id="河南民生" tvg-name="河南民生" tvg-logo="https://live.fanmingming.com/tv/河南民生.png" group-title="本地",HNTV3民生频道(1080i)
-rtp://225.1.4.53:1082
+http://10.10.10.60:4022/udp/225.1.4.53:1082
 #EXTINF:-1 tvg-id="河南法治" tvg-name="河南法治" tvg-logo="https://live.fanmingming.com/tv/河南法治.png" group-title="本地",HNTV4法治频道(1080i)
-rtp://225.1.4.54:1083
+http://10.10.10.60:4022/udp/225.1.4.54:1083
 #EXTINF:-1 tvg-id="河南电视剧" tvg-name="河南电视剧" tvg-logo="https://live.fanmingming.com/tv/河南电视剧.png" group-title="本地",HNTV5电视剧频道(1080i)
-rtp://225.1.4.55:1084
+http://10.10.10.60:4022/udp/225.1.4.55:1084
 #EXTINF:-1 tvg-id="河南新闻" tvg-name="河南新闻" tvg-logo="https://live.fanmingming.com/tv/河南新闻.png" group-title="本地",HNTV6新闻频道(1080i)
-rtp://225.1.4.56:1085
+http://10.10.10.60:4022/udp/225.1.4.56:1085
 #EXTINF:-1 tvg-id="河南公共" tvg-name="河南公共" tvg-logo="https://live.fanmingming.com/tv/河南公共.png" group-title="本地",HNTV8公共频道(1080i)
-rtp://225.1.4.58:1087
+http://10.10.10.60:4022/udp/225.1.4.58:1087
 #EXTINF:-1 tvg-id="河南新农村" tvg-name="河南新农村" tvg-logo="https://live.fanmingming.com/tv/河南乡村.png" group-title="本地",HNTV9乡村频道(1080i)
-rtp://225.1.4.120:1149
-
+http://10.10.10.60:4022/udp/225.1.4.120:1149
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视4K" tvg-logo="https://live.fanmingming.com/tv/北京卫视.png" group-title="卫视",北京卫视4K
-rtp://225.1.5.67:1377
+http://10.10.10.60:4022/udp/225.1.5.67:1377
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视4K" tvg-logo="https://live.fanmingming.com/tv/东方卫视.png" group-title="卫视",东方卫视4K
-rtp://225.1.5.70:1380
+http://10.10.10.60:4022/udp/225.1.5.70:1380
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视4K" tvg-logo="https://live.fanmingming.com/tv/江苏卫视.png" group-title="卫视",江苏卫视4K
-rtp://225.1.5.71:1381
+http://10.10.10.60:4022/udp/225.1.5.71:1381
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视4K" tvg-logo="https://live.fanmingming.com/tv/浙江卫视.png" group-title="卫视",浙江卫视4K
-rtp://225.1.5.72:1382
+http://10.10.10.60:4022/udp/225.1.5.72:1382
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视4K" tvg-logo="https://live.fanmingming.com/tv/山东卫视.png" group-title="卫视",山东卫视4K
-rtp://225.1.5.73:1383
+http://10.10.10.60:4022/udp/225.1.5.73:1383
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视4K" tvg-logo="https://live.fanmingming.com/tv/湖南卫视.png" group-title="卫视",湖南卫视4K
-rtp://225.1.5.76:1386
+http://10.10.10.60:4022/udp/225.1.5.76:1386
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视4K" tvg-logo="https://live.fanmingming.com/tv/四川卫视.png" group-title="卫视",四川卫视4K
-rtp://225.1.5.75:1385
+http://10.10.10.60:4022/udp/225.1.5.75:1385
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视4K" tvg-logo="https://live.fanmingming.com/tv/深圳卫视.png" group-title="卫视",深圳卫视4K
-rtp://225.1.5.68:1378
+http://10.10.10.60:4022/udp/225.1.5.68:1378
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视4K" tvg-logo="https://live.fanmingming.com/tv/广东卫视.png" group-title="卫视",广东卫视4K
-rtp://225.1.5.69:1379
+http://10.10.10.60:4022/udp/225.1.5.69:1379
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://live.fanmingming.com/tv/天津卫视.png" group-title="卫视",天津卫视(1080p)
-rtp://225.1.4.86:1115
+http://10.10.10.60:4022/udp/225.1.4.86:1115
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://live.fanmingming.com/tv/安徽卫视.png" group-title="卫视",安徽卫视(1080p)
-rtp://225.1.4.87:1116
+http://10.10.10.60:4022/udp/225.1.4.87:1116
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.com/tv/湖北卫视.png" group-title="卫视",湖北卫视(1080p)
-rtp://225.1.4.89:1118
+http://10.10.10.60:4022/udp/225.1.4.89:1118
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://live.fanmingming.com/tv/黑龙江卫视.png" group-title="卫视",黑龙江卫视(1080i)
-rtp://225.1.4.91:1120
+http://10.10.10.60:4022/udp/225.1.4.91:1120
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://live.fanmingming.com/tv/贵州卫视.png" group-title="卫视",贵州卫视(1080p)
-rtp://225.1.4.122:1302
+http://10.10.10.60:4022/udp/225.1.4.122:1302
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://live.fanmingming.com/tv/河北卫视.png" group-title="卫视",河北卫视(1080p)
-rtp://225.1.4.123:1304
+http://10.10.10.60:4022/udp/225.1.4.123:1304
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://live.fanmingming.com/tv/江西卫视.png" group-title="卫视",江西卫视(1080i)
-rtp://225.1.4.139:1305
+http://10.10.10.60:4022/udp/225.1.4.139:1305
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://live.fanmingming.com/tv/四川卫视.png" group-title="卫视",四川卫视(1080i)
-rtp://225.1.4.151:1306
+http://10.10.10.60:4022/udp/225.1.4.151:1306
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://live.fanmingming.com/tv/云南卫视.png" group-title="卫视",云南卫视(1080i)
-rtp://225.1.4.152:1307
+http://10.10.10.60:4022/udp/225.1.4.152:1307
 #EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://live.fanmingming.com/tv/重庆卫视.png" group-title="卫视",重庆卫视(1080i)
-rtp://225.1.4.157:1308
+http://10.10.10.60:4022/udp/225.1.4.157:1308
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://live.fanmingming.com/tv/辽宁卫视.png" group-title="卫视",辽宁卫视(1080i)
-rtp://225.1.4.167:1208
+http://10.10.10.60:4022/udp/225.1.4.167:1208
 #EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://live.fanmingming.com/tv/吉林卫视.png" group-title="卫视",吉林卫视(1080i)
-rtp://225.1.4.174:1309
+http://10.10.10.60:4022/udp/225.1.4.174:1309
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://live.fanmingming.com/tv/海南卫视.png" group-title="卫视",海南卫视(1080i)
-rtp://225.1.4.195:1310
+http://10.10.10.60:4022/udp/225.1.4.195:1310
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://live.fanmingming.com/tv/东南卫视.png" group-title="卫视",东南卫视(1080p)
-rtp://225.1.4.228:1274
+http://10.10.10.60:4022/udp/225.1.4.228:1274
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://live.fanmingming.com/tv/广西卫视.png" group-title="卫视",广西卫视(576i)
-rtp://225.1.4.31:1060
+http://10.10.10.60:4022/udp/225.1.4.31:1060
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://live.fanmingming.com/tv/山西卫视.png" group-title="卫视",山西卫视(576p)
-rtp://225.1.4.38:1067
+http://10.10.10.60:4022/udp/225.1.4.38:1067
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://live.fanmingming.com/tv/陕西卫视.png" group-title="卫视",陕西卫视(576p)
-rtp://225.1.4.39:1068
+http://10.10.10.60:4022/udp/225.1.4.39:1068
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://live.fanmingming.com/tv/甘肃卫视.png" group-title="卫视",甘肃卫视(576i)
-rtp://225.1.4.42:1071
+http://10.10.10.60:4022/udp/225.1.4.42:1071
 #EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://live.fanmingming.com/tv/宁夏卫视.png" group-title="卫视",宁夏卫视(576i)
-rtp://225.1.4.43:1072
+http://10.10.10.60:4022/udp/225.1.4.43:1072
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://live.fanmingming.com/tv/青海卫视.png" group-title="卫视",青海卫视(576i)
-rtp://225.1.4.44:1073
+http://10.10.10.60:4022/udp/225.1.4.44:1073
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://live.fanmingming.com/tv/内蒙古卫视.png" group-title="卫视",内蒙古卫视(576p)
-rtp://225.1.4.45:1074
+http://10.10.10.60:4022/udp/225.1.4.45:1074
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://live.fanmingming.com/tv/西藏卫视.png" group-title="卫视",西藏卫视(576p)
-rtp://225.1.4.46:1075
+http://10.10.10.60:4022/udp/225.1.4.46:1075
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://live.fanmingming.com/tv/新疆卫视.png" group-title="卫视",新疆卫视(576i)
-rtp://225.1.4.47:1076
+http://10.10.10.60:4022/udp/225.1.4.47:1076
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://live.fanmingming.com/tv/三沙卫视.png" group-title="卫视",三沙卫视(576i)
-rtp://225.1.4.234:1280
+http://10.10.10.60:4022/udp/225.1.4.234:1280
 #EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://live.fanmingming.com/tv/厦门卫视.png" group-title="卫视",厦门卫视(576p)
-rtp://225.1.4.95:1124
+http://10.10.10.60:4022/udp/225.1.4.95:1124
 #EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://live.fanmingming.com/tv/兵团卫视.png" group-title="卫视",新疆兵团卫视(576p)
-rtp://225.1.4.97:1126
-
+http://10.10.10.60:4022/udp/225.1.4.97:1126
 #EXTINF:-1 tvg-id="CHC高清电影" tvg-name="CHC高清电影" tvg-logo="https://live.fanmingming.com/tv/CHC高清电影.png" group-title="特色",CHC高清电影(1080i)
-rtp://225.1.4.207:1260
+http://10.10.10.60:4022/udp/225.1.4.207:1260
 #EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://live.fanmingming.com/tv/CHC动作电影.png" group-title="特色",CHC动作电影(1080i)
-rtp://225.1.4.208:1261
+http://10.10.10.60:4022/udp/225.1.4.208:1261
 #EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="https://live.fanmingming.com/tv/CHC家庭影院.png" group-title="特色",CHC家庭影院(1080i)
-rtp://225.1.4.209:1262
-
+http://10.10.10.60:4022/udp/225.1.4.209:1262
 #EXTINF:-1 tvg-id="爱上4K" tvg-name="爱上4K" tvg-logo="https://live.fanmingming.com/tv/爱上4K.png" group-title="特色",爱上4K
-rtp://225.1.4.162:1204
-
+http://10.10.10.60:4022/udp/225.1.4.162:1204
 #EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" tvg-logo="https://live.fanmingming.com/tv/卡酷少儿.png" group-title="特色",卡酷动画
-rtp://225.1.4.48:1077
+http://10.10.10.60:4022/udp/225.1.4.48:1077
 #EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://live.fanmingming.com/tv/金鹰卡通.png" group-title="特色",金鹰卡通
-rtp://225.1.4.49:1078
+http://10.10.10.60:4022/udp/225.1.4.49:1078
 #EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://live.fanmingming.com/tv/嘉佳卡通.png" group-title="特色",嘉佳卡通
-rtp://225.1.4.92:1121
-
+http://10.10.10.60:4022/udp/225.1.4.92:1121
 #EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-logo="https://live.fanmingming.com/tv/金鹰纪实.png" group-title="特色",金鹰纪实(1080p)
-rtp://225.1.4.172:1711
-
+http://10.10.10.60:4022/udp/225.1.4.172:1711
 #EXTINF:-1 tvg-id="地理" tvg-name="地理" group-title="特色",地理(1080p)
-rtp://225.1.4.183:1232
-
+http://10.10.10.60:4022/udp/225.1.4.183:1232
 #EXTINF:-1 tvg-id="IPTV经典电影" tvg-name="IPTV经典电影" tvg-logo="https://live.fanmingming.com/tv/IPTV经典电影.png" group-title="特色",经典电影
-rtp://225.1.4.175:1233
+http://10.10.10.60:4022/udp/225.1.4.175:1233
 #EXTINF:-1 tvg-id="IPTV少儿动画" tvg-name="IPTV少儿动画" tvg-logo="https://live.fanmingming.com/tv/IPTV少儿动画.png" group-title="特色",IPTV少儿动画
-rtp://225.1.4.189:1238
+http://10.10.10.60:4022/udp/225.1.4.189:1238
 #EXTINF:-1 tvg-id="谍战剧场专区" tvg-name="IPTV谍战剧场" tvg-logo="https://live.fanmingming.com/tv/IHOT爱谍战.png" group-title="特色",IPTV谍战剧场
-rtp://225.1.4.185:1240
+http://10.10.10.60:4022/udp/225.1.4.185:1240
 #EXTINF:-1 tvg-id="IPTV相声小品" tvg-name="IPTV相声小品" tvg-logo="https://live.fanmingming.com/tv/IPTV相声小品.png" group-title="特色",IPTV相声小品
-rtp://225.1.4.186:1235
+http://10.10.10.60:4022/udp/225.1.4.186:1235
 #EXTINF:-1 tvg-id="热播剧场" tvg-name="IPTV热播剧场" tvg-logo="https://live.fanmingming.com/tv/IPTV热播剧场.png" group-title="特色",IPTV热播剧场
-rtp://225.1.4.190:1239
+http://10.10.10.60:4022/udp/225.1.4.190:1239
 #EXTINF:-1 tvg-id="魅力时尚" tvg-name="IPTV魅力时尚" tvg-logo="https://live.fanmingming.com/tv/IPTV魅力时尚.png" group-title="特色",IPTV魅力时尚
-rtp://225.1.4.205:1253
+http://10.10.10.60:4022/udp/225.1.4.205:1253
 #EXTINF:-1 tvg-name="IPTV野外" group-title="特色",IPTV野外
-rtp://225.1.4.187:1236
+http://10.10.10.60:4022/udp/225.1.4.187:1236
 #EXTINF:-1 tvg-name="IPTV法治" group-title="特色",IPTV法治
-rtp://225.1.4.188:1237
-
+http://10.10.10.60:4022/udp/225.1.4.188:1237
 #EXTINF:-1 tvg-name="爱综艺" group-title="特色",爱综艺
-rtp://225.1.4.204:1252
+http://10.10.10.60:4022/udp/225.1.4.204:1252
 #EXTINF:-1 tvg-name="爱电影" group-title="特色",爱电影
-rtp://225.1.4.6:1035
+http://10.10.10.60:4022/udp/225.1.4.6:1035
 #EXTINF:-1 tvg-name="爱大剧" group-title="特色",爱大剧
-rtp://225.1.4.8:1037
+http://10.10.10.60:4022/udp/225.1.4.8:1037
 #EXTINF:-1 tvg-id="爱体育" tvg-name="爱体育" group-title="特色",爱体育
-rtp://225.1.4.168:1220
-
+http://10.10.10.60:4022/udp/225.1.4.168:1220
 #EXTINF:-1 tvg-name="音乐现场" group-title="特色",音乐现场
-rtp://225.1.4.184:1224
+http://10.10.10.60:4022/udp/225.1.4.184:1224
 #EXTINF:-1 tvg-name="爱生活" group-title="特色",爱生活
-rtp://225.1.4.176:1225
+http://10.10.10.60:4022/udp/225.1.4.176:1225
 #EXTINF:-1 tvg-name="好学生" group-title="特色",好学生
-rtp://225.1.4.177:1226
+http://10.10.10.60:4022/udp/225.1.4.177:1226
 #EXTINF:-1 tvg-id="国学" tvg-name="国学" tvg-logo="https://live.fanmingming.com/tv/国学.png" group-title="特色",国学
-rtp://225.1.4.178:1227
+http://10.10.10.60:4022/udp/225.1.4.178:1227
 #EXTINF:-1 tvg-id="早教" tvg-name="早教" group-title="特色",早教
-rtp://225.1.4.179:1228
+http://10.10.10.60:4022/udp/225.1.4.179:1228
 #EXTINF:-1 tvg-id="高网" tvg-name="高网" tvg-logo="https://live.fanmingming.com/tv/央视高网.png" group-title="特色",高网
-rtp://225.1.4.180:1229
+http://10.10.10.60:4022/udp/225.1.4.180:1229
 #EXTINF:-1 tvg-name="军事" group-title="特色",军事
-rtp://225.1.4.181:1230
+http://10.10.10.60:4022/udp/225.1.4.181:1230
 #EXTINF:-1 tvg-name="美妆" group-title="特色",美妆
-rtp://225.1.4.182:1231
-
+http://10.10.10.60:4022/udp/225.1.4.182:1231
 #EXTINF:-1 tvg-id="精选" tvg-name="精选" tvg-logo="https://live.fanmingming.com/tv/精选.png" group-title="特色",精选
-rtp://225.1.4.253:1299
+http://10.10.10.60:4022/udp/225.1.4.253:1299
 #EXTINF:-1 tvg-id="足球频道" tvg-name="足球" tvg-logo="https://live.fanmingming.com/tv/足球频道.png" group-title="特色",足球
-rtp://225.1.4.200:1250
-
+http://10.10.10.60:4022/udp/225.1.4.200:1250
 #EXTINF:-1 tvg-id="郑州新闻" tvg-name="郑州新闻" group-title="本地",ZZTV1新闻综合(1080i)
-rtp://225.1.4.140:1176
+http://10.10.10.60:4022/udp/225.1.4.140:1176
 #EXTINF:-1 tvg-id="郑州商都" tvg-name="郑州商都" group-title="本地",ZZTV2商都频道(1080i)
-rtp://225.1.4.141:1177
+http://10.10.10.60:4022/udp/225.1.4.141:1177
 #EXTINF:-1 tvg-id="郑州文体" tvg-name="郑州文体" group-title="本地",ZZTV3文体旅游(1080i)
-rtp://225.1.4.142:1178
+http://10.10.10.60:4022/udp/225.1.4.142:1178
 #EXTINF:-1 tvg-id="郑州戏曲" tvg-name="郑州戏曲" tvg-logo="ZZTV4影视戏曲.png" group-title="本地",ZZTV4影视戏曲(576i)
-rtp://225.1.4.146:1182
+http://10.10.10.60:4022/udp/225.1.4.146:1182
 #EXTINF:-1 tvg-id="郑州妇女" tvg-name="郑州妇女" group-title="本地",ZZTV5妇女儿童(1080i)
-rtp://225.1.4.147:1183
+http://10.10.10.60:4022/udp/225.1.4.147:1183
 #EXTINF:-1 tvg-id="郑州生活" tvg-name="郑州生活" group-title="本地",ZZTV6都市生活(1080i)
-rtp://225.1.4.149:1185
+http://10.10.10.60:4022/udp/225.1.4.149:1185
